@@ -1,1 +1,0 @@
-# Simulador-de-Pr-stamos-e-Inter-s-Compuesto-Tabla-de-Amortizaci-n-
